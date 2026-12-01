@@ -10,11 +10,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "fff7cf92670175cccb6201a268a6e5535e0e7e6651f60757935e4bdae9239261"
+      "sha256": "1b1fbc5f0be63011daf88ea9857cdfb6da1e88aec7e62595b3aaa01a6597f086"
     },
     {
       "path": "posts.json",
-      "sha256": "bd0a5db483b9f62579f90f4d1451cd7b6a1501d2a08fded22a7de8635a235b7f"
+      "sha256": "d7dae3a6306e47f7db9ec505867c1181246e7d777c2bf75bfaeb8c41542a1759"
     },
     {
       "path": "posts/2023-03-16-dollar-and-volatility-keep-risk-defensive.html",
@@ -814,15 +814,19 @@
     },
     {
       "path": "posts/2026-11-24-bond-rally-without-risk-relief.html",
-      "sha256": "8fb855aec22df7a71152b4e405a50d61aedd403dd03171377acb724085b91c23"
+      "sha256": "88e4f8114fd229751df00b2d97c06507e1db9c15f25712882868b00653b66949"
+    },
+    {
+      "path": "posts/2026-11-30-rebound-without-breadth-confirmation.html",
+      "sha256": "e910a8e662e52d9c3735ebfacf8191d61dec4bc6686bc060a3b8f0b5bc8f9a94"
     },
     {
       "path": "research-rules.html",
-      "sha256": "aeba114b6f513159f7b229630ee572116dda693fba7312dc2cf419378bbbe38d"
+      "sha256": "586bfcd441d1dc0d2ad210a2d6804d4c39daf7833ec44760712b872dc42de73d"
     },
     {
       "path": "research-rules.json",
-      "sha256": "0389a8e423f41e83ed68c958075cf0fbfbd58ceb26c0f1f5e925bd0d9969e592"
+      "sha256": "d89b2a0d5390ae369e4037cd4541a2fe188e65904930a55fe36b0226f8b90220"
     }
   ],
   "profile": "macro-lens",
