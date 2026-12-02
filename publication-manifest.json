@@ -10,11 +10,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "91c0e619c2564ac28363f8171a5bdb643dfd44099a36db84578e2b5b2d5b1659"
+      "sha256": "b8ce2a720e84bce2aa4420dfa2f5ca3fbcafbe04ba1065e58fe368d45da32c1a"
     },
     {
       "path": "posts.json",
-      "sha256": "4444feb88028c7e59d0b3890e50567146d1f572d73c74da0a39b6b5f82f6f8f9"
+      "sha256": "9167dd5281951c602c8f263b840994f2004fad388d42427e3bd7083064e7ee17"
     },
     {
       "path": "posts/2023-03-16-dollar-and-volatility-keep-risk-defensive.html",
@@ -822,15 +822,15 @@
     },
     {
       "path": "posts/2026-12-01-risk-appetite-outpaces-financing-relief.html",
-      "sha256": "bdf9370d39f234ef447fc0a6497791e2eb3cc61236f1e5b9ba39312ca240783b"
+      "sha256": "04643025138c30320ff6e14d19ececa75062b8bf0e304738352527c77022a55c"
     },
     {
       "path": "research-rules.html",
-      "sha256": "1071f5165f367f80e80db0fe299f08a95356f86ac31cc4afdf84875d5a599c30"
+      "sha256": "1faad578403fce0ef28562d2b9a92a3dd63f023c17aed02a84bf0ce887b49133"
     },
     {
       "path": "research-rules.json",
-      "sha256": "1acd77e43c7d6aa2cf889e5b92982e37251a6e84452f74813754905d07419fc8"
+      "sha256": "f8741980fd0c3715d262acc8f731c3a90ce9b9a78c152fcb330e73738ab87124"
     }
   ],
   "profile": "macro-lens",
