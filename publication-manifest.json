@@ -10,11 +10,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "b8ce2a720e84bce2aa4420dfa2f5ca3fbcafbe04ba1065e58fe368d45da32c1a"
+      "sha256": "e61a7eacb8654c81a09ba941c684379e6f23786914d6dd3fd0f79facd96c8dd0"
     },
     {
       "path": "posts.json",
-      "sha256": "9167dd5281951c602c8f263b840994f2004fad388d42427e3bd7083064e7ee17"
+      "sha256": "64353a082fa4c2120e95ff30363e9ec4cbcd3ae8f18e5706897d1fc38ddb19e8"
     },
     {
       "path": "posts/2023-03-16-dollar-and-volatility-keep-risk-defensive.html",
@@ -825,12 +825,16 @@
       "sha256": "04643025138c30320ff6e14d19ececa75062b8bf0e304738352527c77022a55c"
     },
     {
+      "path": "posts/2026-12-14-the-dollar-climbs-as-the-bounce-fails.html",
+      "sha256": "06a7fb6a195644994f462164899a3ceca8034de487ebd3fb8217bb6a69471653"
+    },
+    {
       "path": "research-rules.html",
-      "sha256": "1faad578403fce0ef28562d2b9a92a3dd63f023c17aed02a84bf0ce887b49133"
+      "sha256": "c1db3ca91b94ab1e5eca0ed19c4af8694034005378530eb77e87476585176a40"
     },
     {
       "path": "research-rules.json",
-      "sha256": "f8741980fd0c3715d262acc8f731c3a90ce9b9a78c152fcb330e73738ab87124"
+      "sha256": "ebaf865b6ef9a6017b2c97c9fdf7690e11ebd8432589573b475cf2d2a73e88a1"
     }
   ],
   "profile": "macro-lens",
