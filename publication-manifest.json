@@ -10,11 +10,11 @@
     },
     {
       "path": "index.html",
-      "sha256": "204692fdf4bd90d375bc5dce40ffefd2bb55b740ce7692099eeaeedf246610a0"
+      "sha256": "2878fda03a4d998096807a40d5e2715d8fae555d4df0c28f3b6a41ed5512617e"
     },
     {
       "path": "posts.json",
-      "sha256": "2e01dec4e89c8d092f58f85aef1f6ce2fea40527006f32e2a9a1e0bfe0fe2010"
+      "sha256": "6c528113591d7352c8fc68f6ed3d0cff6c173d895614b9c7d038ca7840b4c7d8"
     },
     {
       "path": "posts/2023-03-16-dollar-and-volatility-keep-risk-defensive.html",
@@ -845,12 +845,20 @@
       "sha256": "ac8c8135952bb7134ff637c41985e27b5b4ed515477f66b553a507b93212ff03"
     },
     {
+      "path": "posts/2026-12-21.html",
+      "sha256": "b343954319c63299d1ec2c8e8bfa5f9505f25ca0b5c9aef00584e6eb43553708"
+    },
+    {
+      "path": "posts/2026-12-22.html",
+      "sha256": "a8c1855537f147be4cbe709cbeca3f889f523fe62c21785443cfa16c21ed7fa9"
+    },
+    {
       "path": "research-rules.html",
-      "sha256": "3d0fe4caf9c3d454f2edac863914b1fb8919e86358ed1fc9553de590a71d7df9"
+      "sha256": "25dcdea856d0ef81fefef2ca87e0ee48aade3f1f9c2bb5d7ae665388f86bea81"
     },
     {
       "path": "research-rules.json",
-      "sha256": "b553a2f192b443ea09965b5d702a64584d787c86c2aa2ca8719a11befc3fb28a"
+      "sha256": "8e9662f81fc3984d5313ba9c9b874cf08141385d8dfbf158839bdef220fde30d"
     }
   ],
   "profile": "macro-lens",
